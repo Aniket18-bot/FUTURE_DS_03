@@ -111,7 +111,6 @@ An automated Python function that analyzes the dataset live and generates conclu
 ✅ Clean and documented **Google Colab Notebook (.ipynb)**  
 ✅ Interactive **Visual Dashboard (Bar, Pie, Heatmap, Radar)**  
 ✅ Dynamic **Live Insight Generator**  
-✅ Professional **README.md Summary**
 
 ---
 
